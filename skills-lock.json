@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "port-freelens-extension-to-v2": {
+      "source": "freelensapp/freelens-example-extension",
+      "sourceType": "github",
+      "skillPath": "skills/port-freelens-extension-to-v2/SKILL.md",
+      "computedHash": "e4cb66077e182194a6e279c6a0037d963804560de3663a057bc894eeff301aae"
+    }
+  }
+}
